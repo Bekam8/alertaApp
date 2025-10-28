@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "612313377877",
+    "project_id": "alertaapp-d6aa3",
+    "storage_bucket": "alertaapp-d6aa3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612313377877:android:fc64baf5694f09b394f8dc",
+        "android_client_info": {
+          "package_name": "com.example.seguridadapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBL29i6vno2I9jYE-XCvFhP5FKWkChIh0c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
